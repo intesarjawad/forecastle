@@ -214,7 +214,7 @@ wheels = [
 
 [[package]]
 name = "datasets"
-version = "4.8.5"
+version = "5.0.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "dill" },
@@ -232,9 +232,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "xxhash" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/66/34/14cd8e76f907f7d4dca2334cfeec9f81d30fd15c25a015f99aaea694eaed/datasets-4.8.5.tar.gz", hash = "sha256:0f0c1c3d56ffff2c93b2f4c63c95bac94f3d7e8621aea2a2a576275233bba772", size = 605649, upload-time = "2026-04-27T15:43:57.384Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0a/5b/836516269d4f618efe621661cfb6f9acc57e6f95265db3efaee48a5ffe04/datasets-5.0.1.tar.gz", hash = "sha256:ce22bb851efd7494f08aad33b940803784434f6e77763d00679a0dc45fcf686a", size = 641498, upload-time = "2026-07-28T11:09:12.016Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/65/99/00f3196036501b53032c4b1ab8337a0b978dee832ed276dae3815df4e8b5/datasets-4.8.5-py3-none-any.whl", hash = "sha256:5079900781719c0e063a8efdd2cd95a31ad0c63209178669cd23cf1b926149ff", size = 528973, upload-time = "2026-04-27T15:43:53.702Z" },
+    { url = "https://files.pythonhosted.org/packages/44/0b/98fc6eb83333508ca5f44c52b3e287ea8137a0ad582714e2cbc67a02154b/datasets-5.0.1-py3-none-any.whl", hash = "sha256:9fbf73688f8c18f7529b4fe592abd04015f81d1e58001e4bac73ffb2b39d7cc4", size = 559079, upload-time = "2026-07-28T11:09:10.266Z" },
 ]
 
 [[package]]
@@ -257,17 +257,18 @@ wheels = [
 
 [[package]]
 name = "fev"
-version = "0.10.0"
+version = "0.11.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "datasets" },
     { name = "numpy" },
     { name = "pydantic" },
+    { name = "requests" },
     { name = "scipy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/eb/9e/af21153b05aff027f5d861f80f28740221c79c42e02c0c7c071c0c1a51e5/fev-0.10.0.tar.gz", hash = "sha256:509ab1f0ed82355c0b707825b96ff032aaaf817f9e26324b0b9ffe61d0fc36c9", size = 111181, upload-time = "2026-08-31T12:04:33.704Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5a/d2/67934a472240f18896a31fca140944628c6d23a7008549dbb433c091f3f5/fev-0.11.1.tar.gz", hash = "sha256:0f6963e6b8d49ec5c93aa93bb25501e0fd64ae31fb3d71b036cac9a3477741f2", size = 179535, upload-time = "2026-12-21T15:59:55.137Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d3/35/ea4bf38e4f5bcfce13513cc708400522637844f56afcbe4b363259bea8ed/fev-0.10.0-py3-none-any.whl", hash = "sha256:de83fcd73920fc8823e3b2c388ffb4e612e6bc2ab61b27ec991c91e70aea128f", size = 47649, upload-time = "2026-08-31T12:04:32.331Z" },
+    { url = "https://files.pythonhosted.org/packages/77/4e/30cad29f797e018f206ebb3643994055212dfe0cf9a8de9e09b98f21e263/fev-0.11.1-py3-none-any.whl", hash = "sha256:b37a09eef57d4b07fe36fa74f2d4ccf85ec84915519dfb76ce8a6a103dc6f4cc", size = 50440, upload-time = "2026-12-21T15:59:53.71Z" },
 ]
 
 [[package]]
@@ -312,7 +313,7 @@ requires-dist = [
 
 [package.metadata.requires-dev]
 bench = [
-    { name = "datasets", specifier = "==4.8.5" },
+    { name = "datasets", specifier = "==5.0.1" },
     { name = "fev", specifier = ">=0.10.0" },
 ]
 dev = [
