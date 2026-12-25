@@ -21,10 +21,10 @@
     "prepare": "git config core.hooksPath >/dev/null || git config core.hooksPath .githooks"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.6",
-    "typescript": "7.0.2",
-    "@playwright/test": "1.65.0",
-    "@axe-core/playwright": "4.14.0",
-    "lighthouse": "13.6.0"
+    "@biomejs/biome": "2.6.11",
+    "typescript": "7.1.2",
+    "@playwright/test": "1.66.1",
+    "@axe-core/playwright": "4.14.1",
+    "lighthouse": "13.9.1"
   }
 }
